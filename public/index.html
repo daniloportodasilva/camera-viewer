@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📷 Câmera iM7 S - Visualizador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📷 Visualizador da Câmera</h1>
+            <p>Intelbras iM7 S - 360° WI-FI</p>
+        </header>
+
+        <div class="camera-container">
+            <div class="video-wrapper">
+                <img id="cameraFeed" src="/api/stream" alt="Feed da câmera">
+                <div id="loadingOverlay" class="loading-overlay">
+                    <div class="spinner"></div>
+                    <p>Conectando à câmera...</p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="btnReconectar" class="btn btn-primary">
+                    🔄 Reconectar
+                </button>
+                <button id="btnFullscreen" class="btn btn-secondary">
+                    ⛶ Tela Cheia
+                </button>
+                <span id="statusIndicator" class="status offline">
+                    ⚫ Offline
+                </span>
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <h3>📊 Status da Câmera</h3>
+            <div id="statusInfo">
+                <p>⏳ Carregando informações...</p>
+            </div>
+        </div>
+
+        <footer>
+            <small>Protótipo para testes | API desenvolvida com Node.js + FFmpeg</small>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
